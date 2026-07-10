@@ -1,11 +1,3 @@
-# Recomendación principal
-
-El mejor tema doctoral, combinando **novedad científica, viabilidad, encaje con la USC y tus conocimientos previos**, sería:
-
-> **Modelos del mundo JEPA causales, jerárquicos y adaptativos con incertidumbre calibrada para planificación segura a largo horizonte bajo cambios de distribución.**
-
-Una formulación más concreta y atractiva para una propuesta doctoral sería:
-
 ## **CAUSAL-AH-JEPA**
 
 **Causal Adaptive Hierarchical Joint-Embedding Predictive Architectures for Safe Long-Horizon Control from Visual and Event-Based Sensing**
