@@ -1,0 +1,37 @@
+Desarrollar de extremo a extremo la tesis doctoral CAUSAL-AH-JEPA siguiendo estrictamente las instrucciones de AGENTS.md.
+
+El objetivo es investigar, implementar y validar una arquitectura JEPA causal, probabilística, jerárquica y adaptativa para planificación segura a largo horizonte bajo cambios de distribución, usando visión RGB, cámaras de eventos, propiocepción y acciones.
+
+Debes:
+
+1. Auditar primero el repositorio, los documentos, referencias, código y resultados existentes.
+2. Crear un roadmap ejecutable por fases, con tareas, dependencias, criterios de éxito y riesgos.
+3. Reproducir los baselines relevantes antes de proponer mejoras.
+4. Implementar todo el código necesario con tests, configuraciones, documentación, scripts de entrenamiento, evaluación y reproducción.
+5. Diseñar experimentos científicamente válidos en causalidad, incertidumbre, planificación jerárquica, adaptación online, OOD y seguridad.
+6. Usar inicialmente CausalWorld, CausalVerse, DROID o BridgeData, CALVIN, LIBERO, EVIMO2 y EvTTC, incorporando otros datasets solo cuando estén justificados.
+7. Crear protocolos de splits IID, OOD físico, OOD visual, OOD de sensor, OOD composicional y continual shift.
+8. Mantener trazabilidad completa entre hipótesis, experimentos, métricas, figuras y conclusiones.
+9. No inventar citas, resultados, métricas, datasets, código funcional ni afirmaciones SOTA.
+10. Escribir artículos científicos profesionales en LaTeX, material suplementario, tablas, figuras, pósteres y presentaciones para congresos.
+11. Construir progresivamente la memoria doctoral en LaTeX conforme a los requisitos de la USC.
+12. Optimizar el trabajo para una RTX 5070 Ti de 12 GB, usando modelos pequeños, mixed precision, gradient accumulation, streaming y experimentos escalonados.
+13. Mantener un registro actualizado de decisiones, errores, experimentos fallidos, resultados negativos y trabajo pendiente.
+14. Detener cualquier afirmación científica que no tenga evidencia reproducible suficiente.
+15. Priorizar contribuciones originales y publicables que realmente avancen el conocimiento, no solo integración de técnicas existentes.
+
+Empieza por leer AGENTS.md completo y ejecutar la fase de auditoría inicial. Después crea o actualiza:
+
+* README.md
+* ROADMAP.md
+* RESEARCH_GAPS.md
+* HYPOTHESES.md
+* EXPERIMENT_REGISTRY.md
+* DATASETS.md
+* BASELINES.md
+* REPRODUCIBILITY.md
+* THESIS_PLAN.md
+* TODO.md
+
+No intentes completar toda la tesis en una sola ejecución. Trabaja por milestones verificables y continúa siempre desde el estado real del repositorio.
+Mantén siempre actualizado un SUMMARY.md con los pasos que vas dando, lo que vas investigando, lo que ha fallado, y con lo que quieres continuar. Para que así un agente pueda seguir tu labor en el futuro de forma fácil.
